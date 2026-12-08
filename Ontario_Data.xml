@@ -1,0 +1,101 @@
+<ProvincialRegistry>
+    <Province>
+        <ProvinceID>6</ProvinceID>
+        <ProvinceName>Ontario</ProvinceName>
+        <RegionCode>ON</RegionCode>
+    </Province>
+    <Vehicles>
+        <Vehicle>
+                <VehicleID>1</VehicleID>
+                <VIN>867LPO02ORL34WRS5</VIN>
+                <Make>Toyota</Make>
+                <Model>Corolla GT</Model>
+                <MakeYear>1999</MakeYear>
+                <Colour>Brown</Colour>
+                <ProvinceID>6</ProvinceID>
+                <VehicleStatus>Active</VehicleStatus>
+                <OwnerID>3</OwnerID>
+        </Vehicle>
+        <Vehicle>
+            <VehicleID>2</VehicleID>
+            <VIN>67420692184GOTYOU</VIN>
+            <Make>Kia</Make>
+            <Model>Forte</Model>
+            <MakeYear>2013</MakeYear>
+            <Colour>Red</Colour>
+            <ProvinceID>6</ProvinceID>
+            <VehicleStatus>Stolen</VehicleStatus>
+            <OwnerID>1</OwnerID>
+        </Vehicle>
+        <Vehicle>
+            <VehicleID>3</VehicleID>
+            <VIN>3472MESL9301ANE12</VIN>
+            <Make>Kia</Make>
+            <Model>Rio</Model>
+            <MakeYear>2027</MakeYear>
+            <Colour>Black</Colour>
+            <ProvinceID>6</ProvinceID>
+            <VehicleStatus>Stolen</VehicleStatus>
+            <OwnerID>2</OwnerID>
+        </Vehicle>
+        <Vehicle>
+            <VehicleID>4</VehicleID>
+            <VIN>5192AKWO932ALM021</VIN>
+            <Make>Honda</Make>
+            <Model>Civic ST</Model>
+            <MakeYear>2006</MakeYear>
+            <Colour>Blue</Colour>
+            <ProvinceID>6</ProvinceID>
+            <VehicleStatus>Sold</VehicleStatus>
+            <OwnerID>4</OwnerID>
+        </Vehicle>
+        <Vehicle>
+            <VehicleID>5</VehicleID>
+            <VIN>5129304LEAS0392PI</VIN>
+            <Make>Mazda</Make>
+            <Model>Miata</Model>
+            <MakeYear>2027</MakeYear>
+            <Colour>Red</Colour>
+            <ProvinceID>6</ProvinceID>
+            <VehicleStatus>Stolen</VehicleStatus>
+            <OwnerID>5</OwnerID>
+        </Vehicle>
+    </Vehicles>
+    <Owners>
+        <Owner>
+            <OwnerID>3</OwnerID>
+            <FullName>Eli Parker</FullName>
+            <PhoneNumber>9582743957</PhoneNumber>
+            <DriversLicense>P39274830163826</DriversLicense>
+            <Address>100 Portsmouth Ave</Address>
+        </Owner>
+        <Owner>
+            <OwnerID>1</OwnerID>
+            <FullName>Joshua Tchagou</FullName>
+            <PhoneNumber>8760873567</PhoneNumber>
+            <DriversLicense>T385902037591273</DriversLicense>
+            <Address>123 Berry Avenue</Address>
+        </Owner>
+        <Owner>
+            <OwnerID>2</OwnerID>
+            <FullName>Alex McInnes</FullName>
+            <PhoneNumber>9857362947</PhoneNumber>
+            <DriversLicense>M93749201649283</DriversLicense>
+            <Address>945 Drury Lane</Address>
+        </Owner>
+        <Owner>
+            <OwnerID>4</OwnerID>
+            <FullName>Murilo Nascimento</FullName>
+            <PhoneNumber>2035943759</PhoneNumber>
+            <DriversLicense>N92485730174321</DriversLicense>
+            <Address>101 Binary Drive</Address>
+        </Owner>
+        <Owner>
+            <OwnerID>5</OwnerID>
+            <FullName>Ulyses Escandon</FullName>
+            <PhoneNumber>3925843856</PhoneNumber>
+            <DriversLicense>E95748326012647</DriversLicense>
+            <Address>5638 Princess Street</Address>
+        </Owner>
+    </Owners>
+</ProvincialRegistry>
